@@ -1,4 +1,4 @@
- <img src="../InnerPy-Full.svg" width="500" alt="InnerPy">
+<img src="../InnerPy-Full.svg" width="500" alt="InnerPy">
 
 ---
 
@@ -10,4 +10,6 @@ The name **InnerPy** comes from **InnerTube Python**.
 
 ---
 
-**Main repository:** https://github.com/InnerPy/InnerPy
+**InnerPy repository:** https://github.com/InnerPy/InnerPy
+
+**YouPy repository:** https://github.com/InnerPy/YouPy
