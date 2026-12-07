@@ -8,4 +8,6 @@ Our goal is to provide reusable, modular, and maintainable software for develope
 
 The name **InnerPy** comes from **InnerTube Python**.
 
+---
+
 **Main repository:** https://github.com/InnerPy/InnerPy
