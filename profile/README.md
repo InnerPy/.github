@@ -11,5 +11,3 @@ The name **InnerPy** comes from **InnerTube Python**.
 ---
 
 **InnerPy repository:** https://github.com/InnerPy/InnerPy
-
-**YouPy repository:** https://github.com/InnerPy/YouPy
